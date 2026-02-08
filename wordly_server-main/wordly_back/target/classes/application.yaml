@@ -1,0 +1,24 @@
+server:
+  port: 8070
+spring:
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/database
+    username: postgres
+    password:
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+ai:
+  api:
+    key: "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"
+    url: "https://openrouter.ai/api/v1/chat/completions"

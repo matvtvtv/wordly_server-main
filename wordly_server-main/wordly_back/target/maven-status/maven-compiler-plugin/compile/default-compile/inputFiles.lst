@@ -1,0 +1,11 @@
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\controller\MultiUserController.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\controller\UserController.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\model\MultiUser.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\model\User.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\repository\MultiUserRepository.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\repository\UserRepository.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\service\Impl\MultiUserServiceImpl.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\service\Impl\UserServiceImpl.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\service\MultiUserService.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\service\UserService.java
+C:\Programming\wordly_back\src\main\java\com\data\wordly_back\WordlyBackApplication.java
